@@ -1,0 +1,50 @@
+{
+  "id": "/KOUTE/",
+  "name": "KOUTE",
+  "short_name": "KOUTE",
+  "description": "Bible Louis Segond 1910 et Chants d’Espérance haïtiens.",
+  "lang": "fr",
+  "categories": [
+    "lifestyle",
+    "education"
+  ],
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#ffffff",
+  "theme_color": "#194eeb",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Bible Louis Segond",
+      "url": "./#/bible"
+    },
+    {
+      "name": "Chants d’Espérance",
+      "url": "./#/chants"
+    }
+  ]
+}
